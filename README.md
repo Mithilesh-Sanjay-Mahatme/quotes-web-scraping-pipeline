@@ -1,6 +1,7 @@
 # quotes-web-scraping-pipeline
 
 **Overview**
+
 This project demonstrates web scraping using Python and BeautifulSoup by extracting quotes, authors, and tags from the Quotes to Scrape website.
 
 **Tech Stack**
